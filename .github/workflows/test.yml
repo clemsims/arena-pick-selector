@@ -1,0 +1,17 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  macos-checks:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift core checks
+        run: swift run ArenaPickCoreChecks
+      - name: Python audit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Build app
+        run: swift build --product ArenaPickSelector
