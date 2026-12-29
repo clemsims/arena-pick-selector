@@ -1,5 +1,7 @@
 # Arena Pick Selector
 
+![Arena Pick Selector running in a French Hearthstone Arena draft](docs/screenshots/arena-overlay-fr.png)
+
 A native macOS overlay for Hearthstone Arena drafts. It reads the three visible offers, displays public tier ratings, and adjusts each score using the drafted deck's curve and card tags. The app supports English and French card names, three editable live offer fields, and a cost-grouped deck view.
 
 **This project is independent and unofficial.** Hearthstone, its artwork, card names, and related marks belong to Blizzard Entertainment. The app does not modify the game, inject code, automate picks, access game memory, or bypass paid services.
@@ -45,7 +47,7 @@ swift build --product ArenaPickSelector
 - Base ratings are parsed from the publicly displayed [HearthArena tier list](https://www.heartharena.com/tierlist). The app caches the page and reports the fetch date. Availability and page structure may change.
 - The local deck adjustment uses curve and tag heuristics. It is not ArenaSmith, a win-rate model, or a reproduction of any proprietary scoring service.
 - The app does not request HSReplay paid ratings or bypass authorization.
-- No Hearthstone card database or game artwork is bundled in this repository.
+- No Hearthstone card database or individual card-art files are bundled. The example screenshot above contains visible Hearthstone game UI and card art, which remain Blizzard Entertainment content.
 
 See [technical overview and research notes](docs/reverse-engineering.md), [score import format](docs/ratings-format.md), and the [visual project journal](docs/progress.html).
 

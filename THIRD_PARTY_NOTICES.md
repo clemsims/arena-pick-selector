@@ -6,7 +6,7 @@ This project does not vendor third-party source libraries. It uses Apple system 
 
 - **HearthstoneJSON / HearthSim** — Card metadata and localized card names are fetched at runtime from `api.hearthstonejson.com`. HearthstoneJSON states that its site is CC0, while the JSON contains game data copyrighted by Blizzard Entertainment. No card database or artwork is redistributed here. [Project/API](https://hearthstonejson.com/)
 - **HearthArena** — The app reads the publicly displayed class tier list at runtime. The list is third-party content and is not included in this repository. No ownership or relicensing of HearthArena ratings is claimed. [Tier list](https://www.heartharena.com/tierlist)
-- **Hearthstone / Blizzard Entertainment** — Hearthstone names, game data, card artwork, and trademarks belong to Blizzard Entertainment. This project is unofficial and unaffiliated with Blizzard. [HearthstoneJSON notice](https://hearthstonejson.com/)
+- **Hearthstone / Blizzard Entertainment** — Hearthstone names, game data, card artwork, and trademarks belong to Blizzard Entertainment. The README's example screenshot is a user-provided gameplay capture and includes visible Hearthstone UI/card art. It is included to demonstrate the app and is not relicensed by this project. This project is unofficial and unaffiliated with Blizzard. [HearthstoneJSON notice](https://hearthstonejson.com/)
 
 ## HSTracker interoperability and research
 
